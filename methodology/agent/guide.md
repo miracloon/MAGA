@@ -1,5 +1,7 @@
 # Agent 蓝图（Agent Blueprint）
 
+> **所属**：Context 层
+
 > 本文档待后续展开。预留位置，当前无实际需求。
 
 ## 定义
