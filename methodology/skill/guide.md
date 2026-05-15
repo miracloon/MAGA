@@ -226,7 +226,7 @@ metadata:                       # 可选
 
 创建完成后，用以下清单验收：
 
-- [ ] SKILL.md 是否控制在 100 行以内（不含 frontmatter）？超过 200 行则必须拆分
+- [ ] SKILL.md 是否控制在 100 行以内（不含 frontmatter）？超过 200 行时，原则上应拆分
 - [ ] 正文是否只包含"必须立即知道的东西"？细节是否已下沉到 references？
 - [ ] 主题分区是否使用三列表格（Topic / Description / Reference）？
 - [ ] 表达是否简洁？有无冗余描述、说教口吻、不必要的 MUST/ALWAYS？
